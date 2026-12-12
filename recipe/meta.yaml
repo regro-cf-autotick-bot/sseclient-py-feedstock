@@ -1,5 +1,5 @@
 {% set name = "sseclient-py" %}
-{% set version = "2.1.0" %}
+{% set version = "2.1.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   # 1.9.0 was published to PyPI as a wheel only, so build from the GitHub tag
   url: https://github.com/mpetazzoni/sseclient/archive/refs/tags/sseclient-py-{{ version }}.tar.gz
-  sha256: f43f7a3fad4d76ac7afc4297a7f9ccd2c29bd9b26cbfb34ece1341ac8c63802f
+  sha256: 1d25aa5f7975fafe3af269632fea92e93392fd9f347e487c593e4abfb4883b4a
 
 build:
   noarch: python
